@@ -1,5 +1,10 @@
 {
   "project_name": "Your project name",
   "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-') }}",
-  "author": "enchance"
+  "author": "enchance",
+  "email": "{{ cookiecutter.email }}",
+  "create_venv": "Create venv? [y/n]",
+  "use_mkdocs": "Use MkDocs? [y/n]",
+  "allow_anonymous": true,
+  "_jinja2_env_vars": {"lstrip_blocks": true, "trim_blocks": true}
 }
